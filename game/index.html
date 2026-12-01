@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ashen Hollow — Survival Game</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="800"></canvas>
+
+  <div id="hud-top">
+    <div id="hud-left">
+      <div id="day-line"><span id="day-label">HARI 1</span><span id="time-icon">☀</span><span id="time-label">Siang</span></div>
+      <div class="bar-row"><span class="bar-name">HP</span><div class="bar"><div id="hp-fill"></div></div><span id="hp-num">100</span></div>
+      <div class="bar-row"><span class="bar-name">Lapar</span><div class="bar"><div id="hunger-fill"></div></div><span id="hunger-num">100</span></div>
+      <div id="objective">Bertahan 5 hari, lalu bangun Signal Pyre.</div>
+    </div>
+    <div id="hud-right">
+      <div id="inventory"></div>
+      <div id="gear-line"></div>
+    </div>
+  </div>
+
+  <div id="message"></div>
+
+  <div id="craft-panel" class="hidden">
+    <h2>Crafting &amp; Bangun</h2>
+    <div id="recipe-list"></div>
+    <p class="hint">Klik resep untuk membuat. Tekan C untuk tutup.</p>
+  </div>
+
+  <div id="help-bar">WASD / Panah: jalan &nbsp;·&nbsp; E: kumpulkan &nbsp;·&nbsp; Klik / Spasi: serang &nbsp;·&nbsp; Q: makan berry &nbsp;·&nbsp; C: crafting &nbsp;·&nbsp; 1–5: craft cepat</div>
+
+  <div id="title-screen" class="overlay">
+    <h1>ASHEN HOLLOW</h1>
+    <p class="tagline">Bertahanlah 5 hari di hutan berkabut. Kumpulkan kayu, batu, berry, dan serat — buat kapak, obor, dan campfire — lalu nyalakan Signal Pyre saat fajar hari ke-5 agar tim penyelamat menemukanmu.</p>
+    <p class="controls">WASD / Panah — jalan &nbsp;·&nbsp; E — kumpulkan &nbsp;·&nbsp; Klik / Spasi — serang serigala<br>Q — makan berry &nbsp;·&nbsp; C — crafting &nbsp;·&nbsp; Malam hari serigala datang. Api menjauhkan mereka.</p>
+    <button id="start-btn">MULAI BERTAHAN</button>
+  </div>
+
+  <div id="end-screen" class="overlay hidden">
+    <h1 id="end-title"></h1>
+    <p id="end-text"></p>
+    <button id="restart-btn">MAIN LAGI (R)</button>
+  </div>
+</div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
