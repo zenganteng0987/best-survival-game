@@ -1,0 +1,57 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #10140f; height: 100%; overflow: hidden; }
+body { font-family: Georgia, 'Times New Roman', serif; color: #f2e8c9; }
+#stage { position: relative; width: 1280px; height: 800px; margin: 0 auto; }
+#game { display: block; width: 1280px; height: 800px; background: #2e4a26; }
+
+#hud-top { position: absolute; top: 0; left: 0; right: 0; display: flex; justify-content: space-between;
+  padding: 12px 16px; pointer-events: none; text-shadow: 0 1px 3px #000; }
+#hud-left { width: 340px; }
+#day-line { font-size: 22px; font-weight: bold; letter-spacing: 1px; }
+#time-icon { margin-left: 10px; }
+#time-label { font-size: 16px; margin-left: 6px; color: #ffe9a8; }
+.bar-row { display: flex; align-items: center; gap: 8px; margin-top: 6px; }
+.bar-name { width: 46px; font-size: 14px; }
+.bar { flex: 1; height: 16px; background: rgba(0,0,0,.55); border: 1px solid #d8c690; border-radius: 8px; overflow: hidden; }
+#hp-fill { height: 100%; width: 100%; background: #c0392b; }
+#hunger-fill { height: 100%; width: 100%; background: #e67e22; }
+.bar-row span:last-child { width: 30px; text-align: right; font-size: 14px; }
+#objective { margin-top: 8px; font-size: 14px; font-style: italic; color: #ffe9a8; }
+
+#hud-right { text-align: right; }
+#inventory { display: flex; gap: 8px; }
+.inv-slot { min-width: 74px; padding: 6px 8px; background: rgba(0,0,0,.55); border: 1px solid #d8c690;
+  border-radius: 6px; text-align: center; }
+.inv-slot .inv-count { font-size: 20px; font-weight: bold; display: block; }
+.inv-slot .inv-name { font-size: 12px; color: #ffe9a8; }
+#gear-line { margin-top: 8px; font-size: 14px; color: #ffe9a8; }
+
+#message { position: absolute; top: 120px; left: 0; right: 0; text-align: center; font-size: 20px;
+  font-weight: bold; color: #ffe9a8; text-shadow: 0 2px 4px #000; pointer-events: none; }
+
+#craft-panel { position: absolute; top: 110px; right: 16px; width: 330px; background: rgba(20,24,14,.92);
+  border: 2px solid #d8c690; border-radius: 10px; padding: 14px; }
+#craft-panel h2 { font-size: 20px; margin-bottom: 10px; color: #ffe9a8; }
+.recipe { display: flex; justify-content: space-between; align-items: center; gap: 8px;
+  padding: 8px; margin-bottom: 8px; background: rgba(255,255,255,.06); border: 1px solid #6b5d3a; border-radius: 6px; }
+.recipe .r-name { font-weight: bold; font-size: 15px; }
+.recipe .r-cost { font-size: 13px; color: #ffe9a8; }
+.recipe .r-desc { font-size: 12px; color: #cfc4a0; margin-top: 2px; }
+.recipe button { padding: 6px 12px; background: #7a5c1e; color: #fff; border: 1px solid #d8c690;
+  border-radius: 5px; cursor: pointer; font-family: inherit; font-size: 14px; }
+.recipe button:disabled { opacity: .4; cursor: default; }
+.recipe .built { font-size: 13px; color: #8fd18f; }
+#craft-panel .hint { font-size: 12px; color: #cfc4a0; margin-top: 4px; }
+
+#help-bar { position: absolute; bottom: 0; left: 0; right: 0; padding: 8px 16px; font-size: 14px;
+  background: rgba(0,0,0,.55); color: #e8dcc0; text-align: center; }
+
+.overlay { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center;
+  justify-content: center; text-align: center; background: rgba(8,12,8,.78); padding: 40px; }
+.overlay h1 { font-size: 64px; letter-spacing: 6px; color: #ffb347; text-shadow: 0 3px 0 #5a2d00, 0 6px 18px #000; }
+.overlay .tagline { max-width: 640px; font-size: 19px; line-height: 1.5; margin: 18px 0; }
+.overlay .controls { font-size: 15px; line-height: 1.7; color: #ffe9a8; }
+.overlay button { margin-top: 26px; padding: 14px 34px; font-size: 20px; font-family: inherit; font-weight: bold;
+  letter-spacing: 2px; color: #1a1206; background: #ffb347; border: 2px solid #ffe9a8; border-radius: 8px; cursor: pointer; }
+.overlay button:hover { background: #ffc966; }
+.hidden { display: none !important; }
